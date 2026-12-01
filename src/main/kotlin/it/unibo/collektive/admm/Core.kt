@@ -76,11 +76,12 @@ internal inline fun <reified ID : Comparable<ID>> Aggregate<ID>.admm(
     )
     val deviceUpdated = device.copy(control = control)
     val updatedDuals: Map<ID, DualParams> = exchanging(EdgeInfo(deviceUpdated)) { field ->
-        field.map { (neighborID: ID, neighborData: EdgeInfo) ->
+        field.map { (neighborID: ID?, neighborData: EdgeInfo) ->
             val neighborInfo = neighborData.device
             val previousLocalUpdate: LocalDualUpdate =
                 previousDuals[neighborID]?.localDualUpdate ?: LocalDualUpdate()
             when {
+                neighborID == null -> EdgeInfo(deviceUpdated)
                 isOwnerOf(neighborID) -> {
                     // setupPairwiseModel creates the edge model on the first call and
                     // synchronizes its installed control functions (e.g. dynamic providers) on
