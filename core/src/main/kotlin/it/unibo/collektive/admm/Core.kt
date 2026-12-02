@@ -58,8 +58,8 @@ inline fun <reified ID : Comparable<ID>> Aggregate<ID>.admmEntrypoint(
 }
 
 // Inline + reified because gossipMax (in residualUpdate) requires a reified ID.
-context(solver: Solver)
 @PublishedApi
+context(solver: Solver)
 internal inline fun <reified ID : Comparable<ID>> Aggregate<ID>.admm(
     device: Device,
     uNominal: DoubleArray,
