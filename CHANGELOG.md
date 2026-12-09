@@ -1,3 +1,17 @@
+## [4.0.1](https://github.com/angelacorte/carol-experiments/compare/4.0.0...4.0.1) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update plugin publishoncentral to v9.3.5 ([#284](https://github.com/angelacorte/carol-experiments/issues/284)) ([a90ce99](https://github.com/angelacorte/carol-experiments/commit/a90ce997b6c7c4354fbad71c4841a1259fd1eccb))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#285](https://github.com/angelacorte/carol-experiments/issues/285)) ([165f33e](https://github.com/angelacorte/carol-experiments/commit/165f33eb4153d875c168eeeabd6706fde666b951))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 4.0.0 [skip ci] ([8613279](https://github.com/angelacorte/carol-experiments/commit/86132792d3b67502e89bce43858ad972d794744f))
+
 ## [4.0.0](https://github.com/angelacorte/carol-experiments/compare/3.0.13...4.0.0) (2026-12-09)
 
 ### ⚠ BREAKING CHANGES
