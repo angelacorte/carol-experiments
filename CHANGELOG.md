@@ -1,3 +1,17 @@
+## [3.0.12](https://github.com/angelacorte/carol-experiments/compare/3.0.11...3.0.12) (2026-12-02)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#277](https://github.com/angelacorte/carol-experiments/issues/277)) ([82141ed](https://github.com/angelacorte/carol-experiments/commit/82141eda7d07afbe36e51ca310ff61166b59e85d))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#276](https://github.com/angelacorte/carol-experiments/issues/276)) ([17c8802](https://github.com/angelacorte/carol-experiments/commit/17c8802ef4c5760b621fcfeda1bdd73f7f7e52aa))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 3.0.11 [skip ci] ([aef2f1a](https://github.com/angelacorte/carol-experiments/commit/aef2f1a8c2f35ae4f260ab740abd4d946168c036))
+
 ## [3.0.11](https://github.com/angelacorte/carol-experiments/compare/3.0.10...3.0.11) (2026-12-01)
 
 ### Dependency updates
