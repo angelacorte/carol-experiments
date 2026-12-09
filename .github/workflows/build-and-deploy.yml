@@ -6,6 +6,7 @@ on:
 jobs:
   check-simulations-native:
     strategy:
+      max-parallel: 1   # academic WLS allows 2 concurrent Gurobi sessions
       matrix:
         os: [ windows-2025, macos-26, ubuntu-26.04 ]
     runs-on: ${{ matrix.os }}
