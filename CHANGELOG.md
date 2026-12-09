@@ -1,3 +1,17 @@
+## [4.0.0](https://github.com/angelacorte/carol-experiments/compare/3.0.13...4.0.0) (2026-12-09)
+
+### ⚠ BREAKING CHANGES
+
+* separate core and alchemist functionalities into two different modules (#272)
+
+### Features
+
+* separate core and alchemist functionalities into two different modules ([#272](https://github.com/angelacorte/carol-experiments/issues/272)) ([ae54b49](https://github.com/angelacorte/carol-experiments/commit/ae54b4940e58707c0c6bae1609a38bf8776c525a))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 3.0.13 [skip ci] ([3141c5a](https://github.com/angelacorte/carol-experiments/commit/3141c5aa1566b08d519f1af2aabf0a919b18a571))
+
 ## [3.0.13](https://github.com/angelacorte/carol-experiments/compare/3.0.12...3.0.13) (2026-12-09)
 
 ### Dependency updates
