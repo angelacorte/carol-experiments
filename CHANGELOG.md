@@ -1,3 +1,18 @@
+## [3.0.13](https://github.com/angelacorte/carol-experiments/compare/3.0.12...3.0.13) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update alpine docker tag to v3.25.0 ([#281](https://github.com/angelacorte/carol-experiments/issues/281)) ([c1ae8cc](https://github.com/angelacorte/carol-experiments/commit/c1ae8cc7e2e06bf5ec9944991372df87461a9c76))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#279](https://github.com/angelacorte/carol-experiments/issues/279)) ([0ad248d](https://github.com/angelacorte/carol-experiments/commit/0ad248d74543db3a3bacc9e45bf5b2b57dbbf5b4))
+* **deps:** update dependency xarray to v2026.12.0 ([#280](https://github.com/angelacorte/carol-experiments/issues/280)) ([6613618](https://github.com/angelacorte/carol-experiments/commit/66136183f08d5b6b210a0ecdad115a47c633e288))
+* **deps:** update node.js to 26.14 ([#278](https://github.com/angelacorte/carol-experiments/issues/278)) ([416d935](https://github.com/angelacorte/carol-experiments/commit/416d9359d267e5bcfc9218f4ca2b0e948b4929bf))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#282](https://github.com/angelacorte/carol-experiments/issues/282)) ([f2a1acc](https://github.com/angelacorte/carol-experiments/commit/f2a1acc039d74015334fde8dbda0ff539c42a988))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#283](https://github.com/angelacorte/carol-experiments/issues/283)) ([ffbb149](https://github.com/angelacorte/carol-experiments/commit/ffbb14974c7d2aadf3918a9b694c93988d937a40))
+
+### Bug Fixes
+
+* **ci:** add max parallel parameter due to gurobi max sessions ([470d2d4](https://github.com/angelacorte/carol-experiments/commit/470d2d482b0f768a965bd7fc176d397f9e5212f5))
+
 ## [3.0.12](https://github.com/angelacorte/carol-experiments/compare/3.0.11...3.0.12) (2026-12-02)
 
 ### Dependency updates
